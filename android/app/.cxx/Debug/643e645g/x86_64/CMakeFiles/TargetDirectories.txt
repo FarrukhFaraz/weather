@@ -1,0 +1,2 @@
+/Users/sid/Desktop/FLUTTER/PROJECTS/weather_info/android/app/.cxx/Debug/643e645g/x86_64/CMakeFiles/edit_cache.dir
+/Users/sid/Desktop/FLUTTER/PROJECTS/weather_info/android/app/.cxx/Debug/643e645g/x86_64/CMakeFiles/rebuild_cache.dir

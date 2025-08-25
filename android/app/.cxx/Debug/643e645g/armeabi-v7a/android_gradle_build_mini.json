@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/sid/Desktop/FLUTTER/SDKs/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/sid/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/sid/Desktop/FLUTTER/PROJECTS/weather_info/android/app/.cxx/Debug/643e645g/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/sid/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/sid/Desktop/FLUTTER/PROJECTS/weather_info/android/app/.cxx/Debug/643e645g/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
